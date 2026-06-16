@@ -1,0 +1,42 @@
+# secrets
+.env
+
+# VHS demo recordings (regenerate locally; never committed)
+.vhs/
+docs/demo.gif
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node / TypeScript
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Go
+/go/website-email-extractor
+/go/main
+
+# PHP
+vendor/
+
+# Java
+*.class
+
+# Rust
+/rust/target/
+/rust/website-email-extractor
+
+# C / C++ compiled binaries
+*.o
+*.out
+/c/website-email-extractor
+/cpp/website-email-extractor
+
+# misc
+output/
+*.csv
+!examples/*.csv

@@ -1,0 +1,8 @@
+# One website or domain per line. Pipe this file into any implementation:
+#   cat examples/domains.txt | python python/website_email_extractor.py
+# Lines starting with # and blank lines are ignored by your shell's `cat`,
+# so uncomment the ones you want or pass your own.
+stripe.com
+github.com
+tomba.io
+https://www.notion.so

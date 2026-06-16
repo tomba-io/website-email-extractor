@@ -1,0 +1,10 @@
+matthew.yalowitz@stripe.com	Matthew Yalowitz		invalid
+jane@stripe.com	Jane Natoli	Financial Crimes Analyst	valid
+runchen@stripe.com	Runchen Yan		invalid
+willm@stripe.com	Will Moritz	Software Engineer	valid
+chris.thomas@stripe.com	Allison Thomas		invalid
+erica.mallow@stripe.com	Erica Mallow		
+chelsea.davidson@stripe.com	Chelsea Davidson		
+dzhang@stripe.com	Dali Zhang	Software Engineer	valid
+dlee@stripe.com	David Lee	software engineer	
+david.lakata@stripe.com	David Lakata		

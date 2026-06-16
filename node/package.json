@@ -1,0 +1,9 @@
+{
+  "name": "website-email-extractor",
+  "version": "0.1.0",
+  "description": "Extract every public email behind a website, domain, or company via the Tomba Domain Search API.",
+  "bin": { "website-email-extractor": "./index.js" },
+  "type": "commonjs",
+  "engines": { "node": ">=18" },
+  "license": "MIT"
+}

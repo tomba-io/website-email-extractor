@@ -1,0 +1,57 @@
+name: CI
+
+# Build + lint every language implementation. No live API calls (no secrets in
+# CI) — these checks prove each implementation compiles and is syntactically
+# sound. Run the tools locally with a real TOMBA_KEY/TOMBA_SECRET to hit the API.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Python — syntax check
+        run: python3 -m py_compile python/website_email_extractor.py
+
+      - name: Node — syntax check
+        run: node --check node/index.js
+
+      - name: TypeScript — type/parse check (Bun)
+        run: |
+          curl -fsSL https://bun.sh/install | bash
+          ~/.bun/bin/bun build typescript/index.ts --target=bun > /dev/null
+
+      - name: Go — vet + build
+        run: |
+          cd go
+          go vet ./...
+          go build ./...
+
+      - name: PHP — lint
+        run: php -l php/website_email_extractor.php
+
+      - name: Ruby — syntax check
+        run: ruby -c ruby/website_email_extractor.rb
+
+      - name: Perl — syntax check
+        run: perl -c perl/website_email_extractor.pl
+
+      - name: Java — compile
+        run: javac java/WebsiteEmailExtractor.java
+
+      - name: Rust — build
+        run: rustc -O rust/main.rs -o /tmp/wee-rust
+
+      - name: C — build
+        run: cc -O2 -Wall -o /tmp/wee-c c/website_email_extractor.c
+
+      - name: C++ — build
+        run: c++ -std=c++17 -O2 -Wall -o /tmp/wee-cpp cpp/website_email_extractor.cpp
+
+      - name: Bash — syntax check
+        run: bash -n bash/website_email_extractor.sh

@@ -1,0 +1,1709 @@
+{
+  "data": {
+    "organization": {
+      "website_url": "stripe.com",
+      "organization": "Stripe",
+      "location": {
+        "country": "US",
+        "city": "San Francisco",
+        "state": "California",
+        "street_address": "354 oyster point blvd",
+        "postal_code": "94107"
+      },
+      "social_links": {
+        "twitter_url": "https://twitter.com/stripe",
+        "facebook_url": "https://www.facebook.com/stripehq",
+        "linkedin_url": "https://www.linkedin.com/company/stripe",
+        "instagram_url": null,
+        "github_url": null,
+        "youtube_url": null,
+        "pinterest_url": null,
+        "tiktok_url": null
+      },
+      "disposable": false,
+      "webmail": false,
+      "phone_number": false,
+      "industries": "Information Technology and Services",
+      "founded": "2010",
+      "company_size": "5K-10K",
+      "company_type": "privately held",
+      "revenue": "$100M-$250M",
+      "accept_all": true,
+      "description": "stripe is a payment processing platform enabling businesses to accept payments and manage online transactions.",
+      "pattern": "{first}",
+      "total_similar": 37,
+      "keywords": [
+        "édition",
+        "rédaction",
+        "journalisme"
+      ],
+      "ranking": 243,
+      "whois": {
+        "registrar_name": "safenames ltd.",
+        "created_date": "1995-09-12T06:00:00+02:00",
+        "referral_url": "http://www.safenames.net"
+      },
+      "last_updated": "2026-01-27T14:20:59+01:00"
+    },
+    "emails": [
+      {
+        "email": "bill.finn@stripe.com",
+        "first_name": "Bill",
+        "last_name": "Finn",
+        "full_name": "Bill Finn",
+        "gender": "male",
+        "phone_number": true,
+        "type": "personal",
+        "country": "US",
+        "position": null,
+        "department": "",
+        "seniority": null,
+        "twitter": null,
+        "linkedin": "https://www.linkedin.com/in/heybillfinn",
+        "score": 51,
+        "verification": {
+          "date": null,
+          "status": null
+        },
+        "phone_data": [],
+        "sources": [
+          {
+            "uri": "https://tomba.io/robot",
+            "website_url": "tomba.io",
+            "extracted_on": "2025-04-29T01:20:21+02:00",
+            "last_seen_on": "2025-07-03T01:48:08+02:00",
+            "still_on_page": true
+          }
+        ]
+      },
+      {
+        "email": "li.ma@stripe.com",
+        "first_name": "Li",
+        "last_name": "Ma",
+        "full_name": "Li Ma",
+        "gender": "female",
+        "phone_number": false,
+        "type": "personal",
+        "country": "US",
+        "position": null,
+        "department": "",
+        "seniority": null,
+        "twitter": null,
+        "linkedin": "https://www.linkedin.com/in/li-anya-ma-a4566214",
+        "score": 51,
+        "verification": {
+          "date": null,
+          "status": null
+        },
+        "phone_data": [],
+        "sources": [
+          {
+            "uri": "https://tomba.io/robot",
+            "website_url": "tomba.io",
+            "extracted_on": "2025-07-01T15:01:12+02:00",
+            "last_seen_on": "2025-07-04T05:39:26+02:00",
+            "still_on_page": true
+          }
+        ]
+      },
+      {
+        "email": "aldens@stripe.com",
+        "first_name": "Alden",
+        "last_name": "Schatz",
+        "full_name": "Alden Schatz",
+        "gender": "male",
+        "phone_number": false,
+        "type": "personal",
+        "country": "US",
+        "position": "Platforms Growth",
+        "department": "",
+        "seniority": null,
+        "twitter": null,
+        "linkedin": "https://www.linkedin.com/in/alden-schatz-3654a719a",
+        "score": 51,
+        "verification": {
+          "date": null,
+          "status": null
+        },
+        "phone_data": [],
+        "sources": [
+          {
+            "uri": "https://tomba.io/robot",
+            "website_url": "tomba.io",
+            "extracted_on": "2025-04-29T01:20:21+02:00",
+            "last_seen_on": "2025-05-19T20:51:32+02:00",
+            "still_on_page": true
+          }
+        ]
+      },
+      {
+        "email": "patriciadegroot@stripe.com",
+        "first_name": "Patricia",
+        "last_name": "Groot",
+        "full_name": "Patricia Groot",
+        "gender": "female",
+        "phone_number": true,
+        "type": "personal",
+        "country": "US",
+        "position": "Product Marketing",
+        "department": "marketing",
+        "seniority": null,
+        "twitter": null,
+        "linkedin": "https://www.linkedin.com/in/patriciadegrootbe",
+        "score": 100,
+        "verification": {
+          "date": "2026-02-02T00:00:00+01:00",
+          "status": "valid"
+        },
+        "phone_data": [],
+        "sources": [
+          {
+            "uri": "https://tomba.io/robot",
+            "website_url": "tomba.io",
+            "extracted_on": "2025-07-01T15:01:12+02:00",
+            "last_seen_on": "2025-07-02T03:03:21+02:00",
+            "still_on_page": true
+          }
+        ]
+      },
+      {
+        "email": "wcarhart@stripe.com",
+        "first_name": "Will",
+        "last_name": "Carhart",
+        "full_name": "Will Carhart",
+        "gender": "male",
+        "phone_number": true,
+        "type": "personal",
+        "country": "US",
+        "position": "Software",
+        "department": "software",
+        "seniority": null,
+        "twitter": null,
+        "linkedin": "https://www.linkedin.com/in/willcarhart",
+        "score": 51,
+        "verification": {
+          "date": null,
+          "status": null
+        },
+        "phone_data": [],
+        "sources": [
+          {
+            "uri": "https://tomba.io/robot",
+            "website_url": "tomba.io",
+            "extracted_on": "2025-07-01T15:01:12+02:00",
+            "last_seen_on": "2025-07-02T20:53:59+02:00",
+            "still_on_page": true
+          }
+        ]
+      },
+      {
+        "email": "josephlease@stripe.com",
+        "first_name": "Joseph",
+        "last_name": "Lease",
+        "full_name": "Joseph Lease",
+        "gender": "female",
+        "phone_number": false,
+        "type": "personal",
+        "country": "US",
+        "position": "Administrative Business Partner",
+        "department": "administrative",
+        "seniority": null,
+        "twitter": null,
+        "linkedin": "https://www.linkedin.com/in/joseph-lease",
+        "score": 51,
+        "verification": {
+          "date": null,
+          "status": null
+        },
+        "phone_data": [],
+        "sources": [
+          {
+            "uri": "https://tomba.io/robot",
+            "website_url": "tomba.io",
+            "extracted_on": "2025-07-01T15:01:12+02:00",
+            "last_seen_on": "2025-07-03T23:19:59+02:00",
+            "still_on_page": true
+          }
+        ]
+      },
+      {
+        "email": "data-pipeline@stripe.com",
+        "first_name": null,
+        "last_name": null,
+        "full_name": "",
+        "gender": null,
+        "phone_number": false,
+        "type": "generic",
+        "country": null,
+        "position": null,
+        "department": "",
+        "seniority": null,
+        "twitter": null,
+        "linkedin": null,
+        "score": 54,
+        "verification": {
+          "date": null,
+          "status": null
+        },
+        "phone_data": [],
+        "sources": [
+          {
+            "uri": "https://stripe.com/docs/stripe-data/access-data-in-warehouse",
+            "website_url": "stripe.com",
+            "extracted_on": "2022-11-09T19:59:06+01:00",
+            "last_seen_on": "2023-01-08T20:44:14+01:00",
+            "still_on_page": true
+          },
+          {
+            "uri": "https://docs.stripe.com/stripe-data/access-data-in-warehouse",
+            "website_url": "docs.stripe.com",
+            "extracted_on": "2024-09-10T08:50:00+02:00",
+            "last_seen_on": "2025-04-10T19:11:01+02:00",
+            "still_on_page": true
+          },
+          {
+            "uri": "https://docs.stripe.com/stripe-data/access-data-in-warehouse/cloud-storage/azure-blob-storage",
+            "website_url": "docs.stripe.com",
+            "extracted_on": "2024-09-16T06:08:06+02:00",
+            "last_seen_on": "2024-12-09T01:38:38+01:00",
+            "still_on_page": true
+          },
+          {
+            "uri": "https://docs.stripe.com/stripe-data/access-data-in-warehouse/cloud-storage/connection",
+            "website_url": "docs.stripe.com",
+            "extracted_on": "2025-03-21T23:58:35+01:00",
+            "last_seen_on": "2025-04-12T01:16:15+02:00",
+            "still_on_page": true
+          }
+        ]
+      },
+      {
+        "email": "eknurek@stripe.com",
+        "first_name": "Emily",
+        "last_name": "Knurek",
+        "full_name": "Emily Knurek",
+        "gender": "female",
+        "phone_number": true,
+        "type": "personal",
+        "country": "US",
+        "position": "user operations specialist",
+        "department": "operations",
+        "seniority": null,
+        "twitter": null,
+        "linkedin": "https://www.linkedin.com/in/emily-knurek-a644362b",
+        "score": 51,
+        "verification": {
+          "date": null,
+          "status": null
+        },
+        "phone_data": [],
+        "sources": [
+          {
+            "uri": "https://tomba.io/robot",
+            "website_url": "tomba.io",
+            "extracted_on": "2025-07-01T15:01:12+02:00",
+            "last_seen_on": "2025-07-03T12:38:05+02:00",
+            "still_on_page": true
+          }
+        ]
+      },
+      {
+        "email": "christopher.topalis@stripe.com",
+        "first_name": "Christopher",
+        "last_name": "Topalis",
+        "full_name": "Christopher Topalis",
+        "gender": "male",
+        "phone_number": false,
+        "type": "personal",
+        "country": "US",
+        "position": null,
+        "department": "",
+        "seniority": null,
+        "twitter": null,
+        "linkedin": "https://www.linkedin.com/in/christophertopalis",
+        "score": 51,
+        "verification": {
+          "date": null,
+          "status": null
+        },
+        "phone_data": [],
+        "sources": [
+          {
+            "uri": "https://tomba.io/robot",
+            "website_url": "tomba.io",
+            "extracted_on": "2025-04-29T01:20:21+02:00",
+            "last_seen_on": "2025-07-03T06:32:04+02:00",
+            "still_on_page": true
+          }
+        ]
+      },
+      {
+        "email": "dave.auckland@stripe.com",
+        "first_name": "Dave",
+        "last_name": "Auckland",
+        "full_name": "Dave Auckland",
+        "gender": "male",
+        "phone_number": true,
+        "type": "personal",
+        "country": "US",
+        "position": null,
+        "department": "",
+        "seniority": null,
+        "twitter": null,
+        "linkedin": "https://www.linkedin.com/in/dave-auckland-463420",
+        "score": 51,
+        "verification": {
+          "date": null,
+          "status": null
+        },
+        "phone_data": [],
+        "sources": [
+          {
+            "uri": "https://tomba.io/robot",
+            "website_url": "tomba.io",
+            "extracted_on": "2025-07-01T15:01:12+02:00",
+            "last_seen_on": "2025-07-03T08:54:25+02:00",
+            "still_on_page": true
+          }
+        ]
+      },
+      {
+        "email": "neal@stripe.com",
+        "first_name": "Neal",
+        "last_name": "Finne",
+        "full_name": "Neal Finne",
+        "gender": "male",
+        "phone_number": true,
+        "type": "personal",
+        "country": "US",
+        "position": "software engineer",
+        "department": "software",
+        "seniority": null,
+        "twitter": null,
+        "linkedin": "https://www.linkedin.com/in/neal-finne-8588533",
+        "score": 51,
+        "verification": {
+          "date": null,
+          "status": null
+        },
+        "phone_data": [],
+        "sources": [
+          {
+            "uri": "https://tomba.io/robot",
+            "website_url": "tomba.io",
+            "extracted_on": "2025-07-01T15:01:12+02:00",
+            "last_seen_on": "2025-07-02T00:57:33+02:00",
+            "still_on_page": true
+          }
+        ]
+      },
+      {
+        "email": "meng.wang@stripe.com",
+        "first_name": "Meng",
+        "last_name": "Wang",
+        "full_name": "Meng Wang",
+        "gender": "male",
+        "phone_number": true,
+        "type": "personal",
+        "country": "US",
+        "position": null,
+        "department": "",
+        "seniority": null,
+        "twitter": null,
+        "linkedin": "https://www.linkedin.com/in/meng-wang-2b537041",
+        "score": 51,
+        "verification": {
+          "date": null,
+          "status": null
+        },
+        "phone_data": [],
+        "sources": [
+          {
+            "uri": "https://tomba.io/robot",
+            "website_url": "tomba.io",
+            "extracted_on": "2025-07-01T15:01:12+02:00",
+            "last_seen_on": "2025-07-01T20:53:40+02:00",
+            "still_on_page": true
+          }
+        ]
+      },
+      {
+        "email": "ryan.rose@stripe.com",
+        "first_name": "Ryan",
+        "last_name": "Rose",
+        "full_name": "Ryan Rose",
+        "gender": "female",
+        "phone_number": false,
+        "type": "personal",
+        "country": "US",
+        "position": null,
+        "department": "",
+        "seniority": null,
+        "twitter": null,
+        "linkedin": "https://www.linkedin.com/in/rytrose",
+        "score": 51,
+        "verification": {
+          "date": null,
+          "status": null
+        },
+        "phone_data": [],
+        "sources": [
+          {
+            "uri": "https://tomba.io/robot",
+            "website_url": "tomba.io",
+            "extracted_on": "2025-07-01T15:01:12+02:00",
+            "last_seen_on": "2025-07-02T09:21:38+02:00",
+            "still_on_page": true
+          }
+        ]
+      },
+      {
+        "email": "frederic@stripe.com",
+        "first_name": "Frederic",
+        "last_name": "Wagner",
+        "full_name": "Frederic Wagner",
+        "gender": "male",
+        "phone_number": true,
+        "type": "personal",
+        "country": "US",
+        "position": "Senior Program Manager",
+        "department": "management",
+        "seniority": null,
+        "twitter": null,
+        "linkedin": "https://www.linkedin.com/in/frederic-wagner-36400b4a",
+        "score": 51,
+        "verification": {
+          "date": null,
+          "status": null
+        },
+        "phone_data": [],
+        "sources": [
+          {
+            "uri": "https://tomba.io/robot",
+            "website_url": "tomba.io",
+            "extracted_on": "2025-07-01T15:01:12+02:00",
+            "last_seen_on": "2025-07-03T14:15:39+02:00",
+            "still_on_page": true
+          }
+        ]
+      },
+      {
+        "email": "priyankar@stripe.com",
+        "first_name": "Priyanka",
+        "last_name": "Raju",
+        "full_name": "Priyanka Raju",
+        "gender": "female",
+        "phone_number": false,
+        "type": "personal",
+        "country": "US",
+        "position": null,
+        "department": "",
+        "seniority": null,
+        "twitter": null,
+        "linkedin": "https://www.linkedin.com/in/priyanka-raju",
+        "score": 51,
+        "verification": {
+          "date": null,
+          "status": null
+        },
+        "phone_data": [],
+        "sources": [
+          {
+            "uri": "https://tomba.io/robot",
+            "website_url": "tomba.io",
+            "extracted_on": "2025-07-01T15:01:12+02:00",
+            "last_seen_on": "2025-07-02T04:44:03+02:00",
+            "still_on_page": true
+          }
+        ]
+      },
+      {
+        "email": "kay@stripe.com",
+        "first_name": "Kay",
+        "last_name": "Brinkley",
+        "full_name": "Kay Brinkley",
+        "gender": "male",
+        "phone_number": true,
+        "type": "personal",
+        "country": "US",
+        "position": "partnerships",
+        "department": "operations",
+        "seniority": null,
+        "twitter": null,
+        "linkedin": "https://www.linkedin.com/in/evan-kay",
+        "score": 51,
+        "verification": {
+          "date": null,
+          "status": null
+        },
+        "phone_data": [],
+        "sources": [
+          {
+            "uri": "https://tomba.io/robot",
+            "website_url": "tomba.io",
+            "extracted_on": "2025-07-01T15:01:12+02:00",
+            "last_seen_on": "2025-07-03T13:36:43+02:00",
+            "still_on_page": true
+          }
+        ]
+      },
+      {
+        "email": "vardhini.ravi@stripe.com",
+        "first_name": "Vardhini",
+        "last_name": "Ravi",
+        "full_name": "Vardhini Ravi",
+        "gender": "male",
+        "phone_number": false,
+        "type": "personal",
+        "country": "US",
+        "position": null,
+        "department": "",
+        "seniority": null,
+        "twitter": null,
+        "linkedin": "https://www.linkedin.com/in/vardhinir",
+        "score": 51,
+        "verification": {
+          "date": null,
+          "status": null
+        },
+        "phone_data": [],
+        "sources": [
+          {
+            "uri": "https://tomba.io/robot",
+            "website_url": "tomba.io",
+            "extracted_on": "2025-07-01T15:01:12+02:00",
+            "last_seen_on": "2025-07-02T19:56:44+02:00",
+            "still_on_page": true
+          }
+        ]
+      },
+      {
+        "email": "david.robson@stripe.com",
+        "first_name": "David",
+        "last_name": "Robson",
+        "full_name": "David Robson",
+        "gender": "male",
+        "phone_number": true,
+        "type": "personal",
+        "country": "US",
+        "position": null,
+        "department": "",
+        "seniority": null,
+        "twitter": null,
+        "linkedin": "https://www.linkedin.com/in/david-robson-7a356316",
+        "score": 51,
+        "verification": {
+          "date": null,
+          "status": null
+        },
+        "phone_data": [],
+        "sources": [
+          {
+            "uri": "https://tomba.io/robot",
+            "website_url": "tomba.io",
+            "extracted_on": "2025-07-01T15:01:12+02:00",
+            "last_seen_on": "2025-07-03T09:30:57+02:00",
+            "still_on_page": true
+          }
+        ]
+      },
+      {
+        "email": "leland@stripe.com",
+        "first_name": "Leland",
+        "last_name": "Rodger",
+        "full_name": "Leland Rodger",
+        "gender": "male",
+        "phone_number": false,
+        "type": "personal",
+        "country": "US",
+        "position": "treasury",
+        "department": "finance",
+        "seniority": null,
+        "twitter": null,
+        "linkedin": "https://www.linkedin.com/in/leland-rodger-4b074454",
+        "score": 51,
+        "verification": {
+          "date": null,
+          "status": null
+        },
+        "phone_data": [],
+        "sources": [
+          {
+            "uri": "https://tomba.io/robot",
+            "website_url": "tomba.io",
+            "extracted_on": "2025-07-01T15:01:12+02:00",
+            "last_seen_on": "2025-07-04T05:17:23+02:00",
+            "still_on_page": true
+          }
+        ]
+      },
+      {
+        "email": "wcharczuk@stripe.com",
+        "first_name": "Will",
+        "last_name": "Charczuk",
+        "full_name": "Will Charczuk",
+        "gender": "male",
+        "phone_number": true,
+        "type": "personal",
+        "country": "US",
+        "position": "Staff Software Engineer",
+        "department": "software",
+        "seniority": null,
+        "twitter": null,
+        "linkedin": "https://www.linkedin.com/in/wcharczuk",
+        "score": 51,
+        "verification": {
+          "date": null,
+          "status": null
+        },
+        "phone_data": [],
+        "sources": [
+          {
+            "uri": "https://tomba.io/robot",
+            "website_url": "tomba.io",
+            "extracted_on": "2025-07-01T15:01:12+02:00",
+            "last_seen_on": "2025-07-02T20:54:02+02:00",
+            "still_on_page": true
+          }
+        ]
+      },
+      {
+        "email": "robert.taylor@stripe.com",
+        "first_name": "Robert",
+        "last_name": "Taylor",
+        "full_name": "Robert Taylor",
+        "gender": "female",
+        "phone_number": true,
+        "type": "personal",
+        "country": "US",
+        "position": null,
+        "department": "",
+        "seniority": null,
+        "twitter": null,
+        "linkedin": "https://www.linkedin.com/in/robltay",
+        "score": 51,
+        "verification": {
+          "date": null,
+          "status": null
+        },
+        "phone_data": [],
+        "sources": [
+          {
+            "uri": "https://tomba.io/robot",
+            "website_url": "tomba.io",
+            "extracted_on": "2025-07-01T15:01:12+02:00",
+            "last_seen_on": "2025-07-02T07:39:44+02:00",
+            "still_on_page": true
+          }
+        ]
+      },
+      {
+        "email": "kevinv@stripe.com",
+        "first_name": "Kevin",
+        "last_name": "Vincent",
+        "full_name": "Kevin Vincent",
+        "gender": "female",
+        "phone_number": true,
+        "type": "personal",
+        "country": "US",
+        "position": "Security Software Engineer",
+        "department": "software",
+        "seniority": null,
+        "twitter": null,
+        "linkedin": "https://www.linkedin.com/in/vkevin",
+        "score": 51,
+        "verification": {
+          "date": null,
+          "status": null
+        },
+        "phone_data": [],
+        "sources": [
+          {
+            "uri": "https://tomba.io/robot",
+            "website_url": "tomba.io",
+            "extracted_on": "2025-07-01T15:01:12+02:00",
+            "last_seen_on": "2025-07-04T03:02:01+02:00",
+            "still_on_page": true
+          }
+        ]
+      },
+      {
+        "email": "ltomas@stripe.com",
+        "first_name": "Laura",
+        "last_name": "Tomas",
+        "full_name": "Laura Tomas",
+        "gender": "female",
+        "phone_number": false,
+        "type": "personal",
+        "country": "US",
+        "position": "operations specialist",
+        "department": "engineering",
+        "seniority": null,
+        "twitter": null,
+        "linkedin": "https://www.linkedin.com/in/tomaslaura",
+        "score": 51,
+        "verification": {
+          "date": null,
+          "status": null
+        },
+        "phone_data": [],
+        "sources": [
+          {
+            "uri": "https://tomba.io/robot",
+            "website_url": "tomba.io",
+            "extracted_on": "2025-07-01T15:01:12+02:00",
+            "last_seen_on": "2025-07-04T04:46:53+02:00",
+            "still_on_page": true
+          }
+        ]
+      },
+      {
+        "email": "rotimi.opeke@stripe.com",
+        "first_name": "Rotimi",
+        "last_name": "Opeke",
+        "full_name": "Rotimi Opeke",
+        "gender": "male",
+        "phone_number": true,
+        "type": "personal",
+        "country": "US",
+        "position": null,
+        "department": "",
+        "seniority": null,
+        "twitter": null,
+        "linkedin": "https://www.linkedin.com/in/opeke",
+        "score": 26,
+        "verification": {
+          "date": "2026-05-28T00:00:00+02:00",
+          "status": "invalid"
+        },
+        "phone_data": [],
+        "sources": [
+          {
+            "uri": "https://tomba.io/robot",
+            "website_url": "tomba.io",
+            "extracted_on": "2025-07-01T15:01:12+02:00",
+            "last_seen_on": "2025-07-02T08:42:20+02:00",
+            "still_on_page": true
+          }
+        ]
+      },
+      {
+        "email": "lauren.benveniste@stripe.com",
+        "first_name": "Lauren",
+        "last_name": "Benveniste",
+        "full_name": "Lauren Benveniste",
+        "gender": "female",
+        "phone_number": true,
+        "type": "personal",
+        "country": "US",
+        "position": null,
+        "department": "",
+        "seniority": null,
+        "twitter": null,
+        "linkedin": "https://www.linkedin.com/in/laurenbenveniste",
+        "score": 51,
+        "verification": {
+          "date": null,
+          "status": null
+        },
+        "phone_data": [],
+        "sources": [
+          {
+            "uri": "https://tomba.io/robot",
+            "website_url": "tomba.io",
+            "extracted_on": "2025-07-01T15:01:12+02:00",
+            "last_seen_on": "2025-07-04T04:49:27+02:00",
+            "still_on_page": true
+          }
+        ]
+      },
+      {
+        "email": "nina@stripe.com",
+        "first_name": "Nina",
+        "last_name": "Mehta",
+        "full_name": "Nina Mehta",
+        "gender": "female",
+        "phone_number": true,
+        "type": "personal",
+        "country": "US",
+        "position": "product designer",
+        "department": "management",
+        "seniority": "senior",
+        "twitter": null,
+        "linkedin": "https://www.linkedin.com/in/ninameh",
+        "score": 51,
+        "verification": {
+          "date": null,
+          "status": null
+        },
+        "phone_data": [],
+        "sources": [
+          {
+            "uri": "https://tomba.io/robot",
+            "website_url": "tomba.io",
+            "extracted_on": "2025-07-01T15:01:12+02:00",
+            "last_seen_on": "2025-07-02T01:55:54+02:00",
+            "still_on_page": true
+          }
+        ]
+      },
+      {
+        "email": "robson@stripe.com",
+        "first_name": "David",
+        "last_name": "Robson",
+        "full_name": "David Robson",
+        "gender": "male",
+        "phone_number": true,
+        "type": "personal",
+        "country": "US",
+        "position": "Software Engineer",
+        "department": "software",
+        "seniority": null,
+        "twitter": null,
+        "linkedin": "https://www.linkedin.com/in/david-robson-7a356316",
+        "score": 51,
+        "verification": {
+          "date": null,
+          "status": null
+        },
+        "phone_data": [],
+        "sources": [
+          {
+            "uri": "https://tomba.io/robot",
+            "website_url": "tomba.io",
+            "extracted_on": "2025-07-01T15:01:12+02:00",
+            "last_seen_on": "2025-07-03T09:30:57+02:00",
+            "still_on_page": true
+          }
+        ]
+      },
+      {
+        "email": "ncruz@stripe.com",
+        "first_name": "Natalie",
+        "last_name": "Cruz",
+        "full_name": "Natalie Cruz",
+        "gender": "female",
+        "phone_number": true,
+        "type": "personal",
+        "country": "US",
+        "position": "Making it easy to do work",
+        "department": "",
+        "seniority": null,
+        "twitter": null,
+        "linkedin": "https://www.linkedin.com/in/nataliecruz",
+        "score": 51,
+        "verification": {
+          "date": null,
+          "status": null
+        },
+        "phone_data": [],
+        "sources": [
+          {
+            "uri": "https://tomba.io/robot",
+            "website_url": "tomba.io",
+            "extracted_on": "2025-07-01T15:01:12+02:00",
+            "last_seen_on": "2025-07-02T00:35:49+02:00",
+            "still_on_page": true
+          }
+        ]
+      },
+      {
+        "email": "yatin.chhabra@stripe.com",
+        "first_name": "Yatin",
+        "last_name": "Chhabra",
+        "full_name": "Yatin Chhabra",
+        "gender": "male",
+        "phone_number": true,
+        "type": "personal",
+        "country": "US",
+        "position": null,
+        "department": "",
+        "seniority": null,
+        "twitter": null,
+        "linkedin": "https://www.linkedin.com/in/yatin-chhabra-83562917",
+        "score": 51,
+        "verification": {
+          "date": null,
+          "status": null
+        },
+        "phone_data": [],
+        "sources": [
+          {
+            "uri": "https://tomba.io/robot",
+            "website_url": "tomba.io",
+            "extracted_on": "2025-07-01T15:01:12+02:00",
+            "last_seen_on": "2025-07-02T21:20:49+02:00",
+            "still_on_page": true
+          }
+        ]
+      },
+      {
+        "email": "acalderon@stripe.com",
+        "first_name": "Ashley",
+        "last_name": "Calderon",
+        "full_name": "Ashley Calderon",
+        "gender": "male",
+        "phone_number": false,
+        "type": "personal",
+        "country": "US",
+        "position": "Marketing Operations Manager",
+        "department": "marketing",
+        "seniority": null,
+        "twitter": null,
+        "linkedin": "https://www.linkedin.com/in/ashley-calderon-9b754675",
+        "score": 51,
+        "verification": {
+          "date": null,
+          "status": null
+        },
+        "phone_data": [],
+        "sources": [
+          {
+            "uri": "https://tomba.io/robot",
+            "website_url": "tomba.io",
+            "extracted_on": "2025-04-29T01:20:21+02:00",
+            "last_seen_on": "2025-07-03T00:25:38+02:00",
+            "still_on_page": true
+          }
+        ]
+      },
+      {
+        "email": "roshan@stripe.com",
+        "first_name": "Roshan",
+        "last_name": "Sadanani",
+        "full_name": "Roshan Sadanani",
+        "gender": "male",
+        "phone_number": true,
+        "type": "personal",
+        "country": "US",
+        "position": "Support Engineering",
+        "department": "support",
+        "seniority": "junior",
+        "twitter": "https://twitter.com/blattus",
+        "linkedin": "https://www.linkedin.com/in/roshansadanani",
+        "score": 51,
+        "verification": {
+          "date": null,
+          "status": null
+        },
+        "phone_data": [],
+        "sources": [
+          {
+            "uri": "https://tomba.io/robot",
+            "website_url": "tomba.io",
+            "extracted_on": "2025-07-01T15:01:12+02:00",
+            "last_seen_on": "2025-07-02T08:38:16+02:00",
+            "still_on_page": true
+          }
+        ]
+      },
+      {
+        "email": "maggiep@stripe.com",
+        "first_name": "Maggie",
+        "last_name": "Prendergast",
+        "full_name": "Maggie Prendergast",
+        "gender": "female",
+        "phone_number": false,
+        "type": "personal",
+        "country": "US",
+        "position": "People Operations",
+        "department": "operations",
+        "seniority": null,
+        "twitter": null,
+        "linkedin": "https://www.linkedin.com/in/margaret-prendergast",
+        "score": 51,
+        "verification": {
+          "date": null,
+          "status": null
+        },
+        "phone_data": [],
+        "sources": [
+          {
+            "uri": "https://tomba.io/robot",
+            "website_url": "tomba.io",
+            "extracted_on": "2025-07-01T15:01:12+02:00",
+            "last_seen_on": "2025-07-01T16:12:33+02:00",
+            "still_on_page": true
+          }
+        ]
+      },
+      {
+        "email": "jordan.ganoff@stripe.com",
+        "first_name": "Jordan",
+        "last_name": "Ganoff",
+        "full_name": "Jordan Ganoff",
+        "gender": "male",
+        "phone_number": true,
+        "type": "personal",
+        "country": "US",
+        "position": null,
+        "department": "",
+        "seniority": null,
+        "twitter": null,
+        "linkedin": "https://www.linkedin.com/in/jganoff",
+        "score": 51,
+        "verification": {
+          "date": null,
+          "status": null
+        },
+        "phone_data": [],
+        "sources": [
+          {
+            "uri": "https://tomba.io/robot",
+            "website_url": "tomba.io",
+            "extracted_on": "2025-07-01T15:01:12+02:00",
+            "last_seen_on": "2025-07-03T23:03:39+02:00",
+            "still_on_page": true
+          }
+        ]
+      },
+      {
+        "email": "jeff@stripe.com",
+        "first_name": "Jeff",
+        "last_name": "Winner",
+        "full_name": "Jeff Winner",
+        "gender": "male",
+        "phone_number": true,
+        "type": "personal",
+        "country": "US",
+        "position": "head engineering",
+        "department": "executive",
+        "seniority": "head",
+        "twitter": "https://twitter.com/eigenvariable",
+        "linkedin": null,
+        "score": 51,
+        "verification": {
+          "date": null,
+          "status": null
+        },
+        "phone_data": [],
+        "sources": [
+          {
+            "uri": "https://tomba.io/robot",
+            "website_url": "tomba.io",
+            "extracted_on": "2025-07-01T15:01:12+02:00",
+            "last_seen_on": "2025-07-03T19:51:46+02:00",
+            "still_on_page": true
+          }
+        ]
+      },
+      {
+        "email": "katie.callis@stripe.com",
+        "first_name": "Katie",
+        "last_name": "Callis",
+        "full_name": "Katie Callis",
+        "gender": "female",
+        "phone_number": true,
+        "type": "personal",
+        "country": "US",
+        "position": null,
+        "department": "",
+        "seniority": null,
+        "twitter": null,
+        "linkedin": "https://www.linkedin.com/in/kcallisstripe",
+        "score": 51,
+        "verification": {
+          "date": null,
+          "status": null
+        },
+        "phone_data": [],
+        "sources": [
+          {
+            "uri": "https://tomba.io/robot",
+            "website_url": "tomba.io",
+            "extracted_on": "2025-07-01T15:01:12+02:00",
+            "last_seen_on": "2025-07-04T01:33:34+02:00",
+            "still_on_page": true
+          }
+        ]
+      },
+      {
+        "email": "risk-intelligence@stripe.com",
+        "first_name": null,
+        "last_name": null,
+        "full_name": "",
+        "gender": null,
+        "phone_number": false,
+        "type": "generic",
+        "country": null,
+        "position": null,
+        "department": "",
+        "seniority": null,
+        "twitter": null,
+        "linkedin": null,
+        "score": 52,
+        "verification": {
+          "date": null,
+          "status": null
+        },
+        "phone_data": [],
+        "sources": [
+          {
+            "uri": "https://docs.stripe.com/financial-connections/ach-direct-debit-payments",
+            "website_url": "docs.stripe.com",
+            "extracted_on": "2025-12-06T16:39:36+01:00",
+            "last_seen_on": "2026-05-16T23:49:38+02:00",
+            "still_on_page": true
+          },
+          {
+            "uri": "https://docs.stripe.com/financial-connections/ach-direct-debit-payments?dashboard-or-api=dashboard",
+            "website_url": "docs.stripe.com",
+            "extracted_on": "2026-02-07T23:20:56+01:00",
+            "last_seen_on": "2026-03-05T09:22:07+01:00",
+            "still_on_page": true
+          }
+        ]
+      },
+      {
+        "email": "nam@stripe.com",
+        "first_name": "Nam",
+        "last_name": "Pham",
+        "full_name": "Nam Pham",
+        "gender": "male",
+        "phone_number": false,
+        "type": "personal",
+        "country": "US",
+        "position": "Senior",
+        "department": "",
+        "seniority": null,
+        "twitter": null,
+        "linkedin": "https://www.linkedin.com/in/npham24",
+        "score": 51,
+        "verification": {
+          "date": null,
+          "status": null
+        },
+        "phone_data": [],
+        "sources": [
+          {
+            "uri": "https://tomba.io/robot",
+            "website_url": "tomba.io",
+            "extracted_on": "2025-07-01T15:01:12+02:00",
+            "last_seen_on": "2025-07-02T00:18:45+02:00",
+            "still_on_page": true
+          }
+        ]
+      },
+      {
+        "email": "bita.gorjiara@stripe.com",
+        "first_name": "Bita",
+        "last_name": "Gorjiara",
+        "full_name": "Bita Gorjiara",
+        "gender": "female",
+        "phone_number": false,
+        "type": "personal",
+        "country": "US",
+        "position": "I&#39;m passionate about building engineering teams that build amazing products for users",
+        "department": "engineering",
+        "seniority": null,
+        "twitter": null,
+        "linkedin": "https://www.linkedin.com/in/gorjiara",
+        "score": 51,
+        "verification": {
+          "date": null,
+          "status": null
+        },
+        "phone_data": [],
+        "sources": [
+          {
+            "uri": "https://tomba.io/robot",
+            "website_url": "tomba.io",
+            "extracted_on": "2025-04-29T01:20:21+02:00",
+            "last_seen_on": "2025-07-03T01:58:42+02:00",
+            "still_on_page": true
+          }
+        ]
+      },
+      {
+        "email": "clayville@stripe.com",
+        "first_name": "Mike",
+        "last_name": "Clayville",
+        "full_name": "Mike Clayville",
+        "gender": "male",
+        "phone_number": true,
+        "type": "personal",
+        "country": "US",
+        "position": null,
+        "department": "",
+        "seniority": null,
+        "twitter": null,
+        "linkedin": null,
+        "score": 51,
+        "verification": {
+          "date": null,
+          "status": null
+        },
+        "phone_data": [],
+        "sources": [
+          {
+            "uri": "https://paganresearch.io/company/stripe",
+            "website_url": "paganresearch.io",
+            "extracted_on": "2023-04-19T03:28:04+02:00",
+            "last_seen_on": "2024-12-18T15:19:56+01:00",
+            "still_on_page": false
+          }
+        ]
+      },
+      {
+        "email": "thairu+currencies@stripe.com",
+        "first_name": null,
+        "last_name": null,
+        "full_name": "",
+        "gender": null,
+        "phone_number": false,
+        "type": "personal",
+        "country": null,
+        "position": null,
+        "department": "",
+        "seniority": null,
+        "twitter": null,
+        "linkedin": null,
+        "score": 51,
+        "verification": {
+          "date": null,
+          "status": null
+        },
+        "phone_data": [],
+        "sources": [
+          {
+            "uri": "https://stripe.com/blog/new-currencies",
+            "website_url": "stripe.com",
+            "extracted_on": "2025-03-24T15:16:15+01:00",
+            "last_seen_on": "2025-10-31T03:28:13+01:00",
+            "still_on_page": true
+          }
+        ]
+      },
+      {
+        "email": "benjamintucker@stripe.com",
+        "first_name": "Benjamin",
+        "last_name": "Tucker",
+        "full_name": "Benjamin Tucker",
+        "gender": "female",
+        "phone_number": false,
+        "type": "personal",
+        "country": "US",
+        "position": "software engineer",
+        "department": "software",
+        "seniority": null,
+        "twitter": null,
+        "linkedin": "https://www.linkedin.com/in/benjamin-tucker-89281099",
+        "score": 51,
+        "verification": {
+          "date": null,
+          "status": null
+        },
+        "phone_data": [],
+        "sources": [
+          {
+            "uri": "https://tomba.io/robot",
+            "website_url": "tomba.io",
+            "extracted_on": "2025-04-29T01:20:21+02:00",
+            "last_seen_on": "2025-07-03T01:22:15+02:00",
+            "still_on_page": true
+          }
+        ]
+      },
+      {
+        "email": "geoff.landskov@stripe.com",
+        "first_name": "Geoff",
+        "last_name": "Landskov",
+        "full_name": "Geoff Landskov",
+        "gender": "male",
+        "phone_number": true,
+        "type": "personal",
+        "country": "US",
+        "position": null,
+        "department": "",
+        "seniority": null,
+        "twitter": null,
+        "linkedin": "https://www.linkedin.com/in/geoff-landskov-00ab6b21",
+        "score": 51,
+        "verification": {
+          "date": null,
+          "status": null
+        },
+        "phone_data": [],
+        "sources": [
+          {
+            "uri": "https://tomba.io/robot",
+            "website_url": "tomba.io",
+            "extracted_on": "2025-07-01T15:01:12+02:00",
+            "last_seen_on": "2025-07-03T14:50:35+02:00",
+            "still_on_page": true
+          }
+        ]
+      },
+      {
+        "email": "geoff.w@stripe.com",
+        "first_name": "Geoff",
+        "last_name": "W",
+        "full_name": "Geoff W",
+        "gender": "male",
+        "phone_number": false,
+        "type": "personal",
+        "country": "US",
+        "position": null,
+        "department": "",
+        "seniority": null,
+        "twitter": null,
+        "linkedin": "https://www.linkedin.com/in/gwinterbourne",
+        "score": 51,
+        "verification": {
+          "date": null,
+          "status": null
+        },
+        "phone_data": [],
+        "sources": [
+          {
+            "uri": "https://tomba.io/robot",
+            "website_url": "tomba.io",
+            "extracted_on": "2025-07-01T15:01:12+02:00",
+            "last_seen_on": "2025-07-03T14:51:42+02:00",
+            "still_on_page": true
+          }
+        ]
+      },
+      {
+        "email": "kamil@stripe.com",
+        "first_name": "Kamil",
+        "last_name": "Pajdzik",
+        "full_name": "Kamil Pajdzik",
+        "gender": "male",
+        "phone_number": false,
+        "type": "personal",
+        "country": "US",
+        "position": null,
+        "department": "",
+        "seniority": null,
+        "twitter": null,
+        "linkedin": "https://www.linkedin.com/in/pajdzik",
+        "score": 51,
+        "verification": {
+          "date": null,
+          "status": null
+        },
+        "phone_data": [],
+        "sources": [
+          {
+            "uri": "https://tomba.io/robot",
+            "website_url": "tomba.io",
+            "extracted_on": "2025-07-01T15:01:12+02:00",
+            "last_seen_on": "2025-07-04T00:39:23+02:00",
+            "still_on_page": true
+          }
+        ]
+      },
+      {
+        "email": "rabrams@stripe.com",
+        "first_name": "Ryan",
+        "last_name": "Abrams",
+        "full_name": "Ryan Abrams",
+        "gender": "male",
+        "phone_number": false,
+        "type": "personal",
+        "country": "US",
+        "position": "Engineer",
+        "department": "engineering",
+        "seniority": null,
+        "twitter": null,
+        "linkedin": "https://www.linkedin.com/in/ryan-abrams-03589975",
+        "score": 51,
+        "verification": {
+          "date": null,
+          "status": null
+        },
+        "phone_data": [],
+        "sources": [
+          {
+            "uri": "https://tomba.io/robot",
+            "website_url": "tomba.io",
+            "extracted_on": "2025-07-01T15:01:12+02:00",
+            "last_seen_on": "2025-07-02T09:03:08+02:00",
+            "still_on_page": true
+          }
+        ]
+      },
+      {
+        "email": "chandra@stripe.com",
+        "first_name": "Chandra",
+        "last_name": "Arthur",
+        "full_name": "Chandra Arthur",
+        "gender": "male",
+        "phone_number": false,
+        "type": "personal",
+        "country": "US",
+        "position": "Experienced marketing leader and strategist interested in transformative, innovative tech",
+        "department": "marketing",
+        "seniority": null,
+        "twitter": null,
+        "linkedin": "https://www.linkedin.com/in/chandraearthur",
+        "score": 51,
+        "verification": {
+          "date": null,
+          "status": null
+        },
+        "phone_data": [],
+        "sources": [
+          {
+            "uri": "https://tomba.io/robot",
+            "website_url": "tomba.io",
+            "extracted_on": "2025-04-29T01:20:21+02:00",
+            "last_seen_on": "2025-07-03T05:08:07+02:00",
+            "still_on_page": true
+          }
+        ]
+      },
+      {
+        "email": "ikim@stripe.com",
+        "first_name": "Isaac",
+        "last_name": "Kim",
+        "full_name": "Isaac Kim",
+        "gender": "male",
+        "phone_number": false,
+        "type": "personal",
+        "country": "US",
+        "position": "GTM",
+        "department": "",
+        "seniority": null,
+        "twitter": null,
+        "linkedin": "https://www.linkedin.com/in/isaackim-sdg",
+        "score": 51,
+        "verification": {
+          "date": null,
+          "status": null
+        },
+        "phone_data": [],
+        "sources": [
+          {
+            "uri": "https://tomba.io/robot",
+            "website_url": "tomba.io",
+            "extracted_on": "2025-07-01T15:01:12+02:00",
+            "last_seen_on": "2025-07-03T17:18:25+02:00",
+            "still_on_page": true
+          }
+        ]
+      },
+      {
+        "email": "complaints-in@stripe.com",
+        "first_name": null,
+        "last_name": null,
+        "full_name": "",
+        "gender": null,
+        "phone_number": true,
+        "type": "generic",
+        "country": null,
+        "position": null,
+        "department": "",
+        "seniority": null,
+        "twitter": null,
+        "linkedin": null,
+        "score": 60,
+        "verification": {
+          "date": null,
+          "status": null
+        },
+        "phone_data": [],
+        "sources": [
+          {
+            "uri": "https://stripe.com/en-gi/privacy",
+            "website_url": "stripe.com",
+            "extracted_on": "2024-09-07T12:35:04+02:00",
+            "last_seen_on": "2024-10-07T20:25:50+02:00",
+            "still_on_page": true
+          },
+          {
+            "uri": "https://stripe.com/en-pt/privacy",
+            "website_url": "stripe.com",
+            "extracted_on": "2024-09-07T11:22:24+02:00",
+            "last_seen_on": "2024-10-08T00:28:20+02:00",
+            "still_on_page": true
+          },
+          {
+            "uri": "https://stripe.com/en-cy/privacy/th",
+            "website_url": "stripe.com",
+            "extracted_on": "2024-09-07T14:14:49+02:00",
+            "last_seen_on": "2024-10-08T23:29:32+02:00",
+            "still_on_page": true
+          },
+          {
+            "uri": "https://essene.net/essenehumanesociety/",
+            "website_url": "essene.net",
+            "extracted_on": "2024-09-09T12:00:55+02:00",
+            "last_seen_on": "2024-12-24T07:33:47+01:00",
+            "still_on_page": true
+          },
+          {
+            "uri": "https://link.com/en-at/privacy",
+            "website_url": "link.com",
+            "extracted_on": "2024-09-14T20:59:45+02:00",
+            "last_seen_on": "2024-12-03T18:51:15+01:00",
+            "still_on_page": true
+          },
+          {
+            "uri": "https://link.com/au/privacy-prior",
+            "website_url": "link.com",
+            "extracted_on": "2024-09-18T21:46:40+02:00",
+            "last_seen_on": "2024-12-08T17:58:38+01:00",
+            "still_on_page": true
+          },
+          {
+            "uri": "https://link.com/en-hk/privacy",
+            "website_url": "link.com",
+            "extracted_on": "2024-09-18T21:01:11+02:00",
+            "last_seen_on": "2024-12-09T19:20:09+01:00",
+            "still_on_page": true
+          },
+          {
+            "uri": "https://www.thefairymaker.com/data-protection",
+            "website_url": "www.thefairymaker.com",
+            "extracted_on": "2024-11-02T17:16:19+01:00",
+            "last_seen_on": "2024-12-18T23:54:50+01:00",
+            "still_on_page": true
+          },
+          {
+            "uri": "https://support.stripe.com/questions/stripe-complaints-in-india",
+            "website_url": "support.stripe.com",
+            "extracted_on": "2026-02-17T19:24:34+01:00",
+            "last_seen_on": "2026-02-18T09:45:46+01:00",
+            "still_on_page": true
+          },
+          {
+            "uri": "https://tomba.io/robot",
+            "website_url": "tomba.io",
+            "extracted_on": "2026-04-27T15:47:58+02:00",
+            "last_seen_on": "2026-04-27T21:00:52+02:00",
+            "still_on_page": true
+          }
+        ]
+      },
+      {
+        "email": "melaniecooray@stripe.com",
+        "first_name": "Melanie",
+        "last_name": "Cooray",
+        "full_name": "Melanie Cooray",
+        "gender": "female",
+        "phone_number": true,
+        "type": "personal",
+        "country": "US",
+        "position": "Software Engineer",
+        "department": "software",
+        "seniority": null,
+        "twitter": null,
+        "linkedin": "https://www.linkedin.com/in/melanie-cooray",
+        "score": 51,
+        "verification": {
+          "date": null,
+          "status": null
+        },
+        "phone_data": [],
+        "sources": [
+          {
+            "uri": "https://tomba.io/robot",
+            "website_url": "tomba.io",
+            "extracted_on": "2025-07-01T15:01:12+02:00",
+            "last_seen_on": "2025-07-01T20:24:26+02:00",
+            "still_on_page": true
+          }
+        ]
+      },
+      {
+        "email": "support+github@stripe.com",
+        "first_name": null,
+        "last_name": null,
+        "full_name": "",
+        "gender": null,
+        "phone_number": false,
+        "type": "personal",
+        "country": null,
+        "position": null,
+        "department": "",
+        "seniority": null,
+        "twitter": null,
+        "linkedin": null,
+        "score": 58,
+        "verification": {
+          "date": null,
+          "status": null
+        },
+        "phone_data": [],
+        "sources": [
+          {
+            "uri": "https://eurasiapeace.org/politique-de-confidentialite-et-de-gestion-des-cookies/",
+            "website_url": "eurasiapeace.org",
+            "extracted_on": "2024-09-10T08:38:03+02:00",
+            "last_seen_on": "2025-08-08T05:09:47+02:00",
+            "still_on_page": true
+          },
+          {
+            "uri": "https://github.com/stripe",
+            "website_url": "github.com",
+            "extracted_on": "2024-09-20T03:45:15+02:00",
+            "last_seen_on": "2025-03-14T18:06:48+01:00",
+            "still_on_page": true
+          },
+          {
+            "uri": "https://github.com/stripe-samples/subscription-use-cases",
+            "website_url": "github.com",
+            "extracted_on": "2024-11-02T08:04:45+01:00",
+            "last_seen_on": "2024-12-16T01:24:24+01:00",
+            "still_on_page": true
+          },
+          {
+            "uri": "https://shopify.github.io/third-party-open-source-info/latest/Shopify%20Mobile%20for%20IOS.html",
+            "website_url": "shopify.github.io",
+            "extracted_on": "2025-05-23T09:33:08+02:00",
+            "last_seen_on": "2025-09-06T04:48:55+02:00",
+            "still_on_page": true
+          },
+          {
+            "uri": "https://github.saobby.my.eu.org/stripe",
+            "website_url": "github.saobby.my.eu.org",
+            "extracted_on": "2025-06-19T08:01:55+02:00",
+            "last_seen_on": "2025-07-20T00:06:48+02:00",
+            "still_on_page": true
+          },
+          {
+            "uri": "https://github.com/stripe-samples/checkout-single-subscription",
+            "website_url": "github.com",
+            "extracted_on": "2025-09-18T12:05:18+02:00",
+            "last_seen_on": "2025-10-11T10:31:45+02:00",
+            "still_on_page": true
+          },
+          {
+            "uri": "https://eurasiapeace.org/politique-de-confidentialite",
+            "website_url": "eurasiapeace.org",
+            "extracted_on": "2025-10-10T13:27:19+02:00",
+            "last_seen_on": "2025-10-30T17:03:35+01:00",
+            "still_on_page": true
+          },
+          {
+            "uri": "https://services-client.pro/service-client/stripe/",
+            "website_url": "services-client.pro",
+            "extracted_on": "2025-11-15T13:08:45+01:00",
+            "last_seen_on": "2025-12-14T18:42:46+01:00",
+            "still_on_page": true
+          }
+        ]
+      }
+    ]
+  },
+  "meta": {
+    "total": 5006,
+    "pageSize": 50,
+    "current": 2,
+    "total_pages": 101,
+    "params": {
+      "domain": "stripe.com",
+      "company": "",
+      "page": 2,
+      "limit": 50,
+      "department": null,
+      "country": null,
+      "type": "all",
+      "live": false,
+      "enrich_mobile": false,
+      "webhook_url": null
+    }
+  }
+}
